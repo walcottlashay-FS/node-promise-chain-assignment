@@ -10,7 +10,7 @@ function fetchUserData(userId) {
         return;
       }
 
-      let user = { id: userId, name: 'User ' + userId };
+      const user = { id: userId, name: 'User ' + userId };
       resolve(user);
     }, 1000);
   });
@@ -25,7 +25,7 @@ function fetchUserPosts(userId) {
         return;
       }
 
-      let posts = ['Post 1', 'Post 2', 'Post 3'];
+      const posts = ['Post 1', 'Post 2', 'Post 3'];
       resolve(posts);
     }, 1000);
   });
@@ -40,7 +40,7 @@ function fetchPostComments(postId) {
         return;
       }
 
-      let comments = ['Comment 1', 'Comment 2'];
+      const comments = ['Comment 1', 'Comment 2'];
       resolve(comments);
     }, 1000);
   });
